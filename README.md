@@ -4,7 +4,7 @@ ShopSphere is a modern React-based E-Commerce web application that allows users 
 
 ## 🚀 Live Demo
 
-https://your-netlify-link.netlify.app
+https://bejewelled-praline-ae0b18.netlify.app/payment
 
 ## 📂 GitHub Repository
 
