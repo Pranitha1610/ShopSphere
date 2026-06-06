@@ -1,16 +1,93 @@
-# React + Vite
+# 🛒 ShopSphere - E-Commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ShopSphere is a modern React-based E-Commerce web application that allows users to browse products, view product details, add items to cart, and complete purchases through multiple payment methods.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://your-netlify-link.netlify.app
 
-## React Compiler
+## 📂 GitHub Repository
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+https://github.com/Pranitha1610/ShopSphere
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+### 🏠 Home Page
+- Attractive landing page
+- Featured products
+- Responsive design
+
+### 📦 Products
+- Product listing page
+- Product detail page
+- Product images, descriptions, and pricing
+
+### 🛒 Shopping Cart
+- Add to cart
+- Remove products
+- Update quantity
+- Dynamic cart total
+
+### ⚡ Buy Now
+- Purchase a single product directly
+- Skip cart process
+
+### 💳 Payment System
+- Card Payment
+- UPI Payment
+- Cash on Delivery (COD)
+- Address validation
+
+### 📍 Address Management
+- Add delivery address
+- Edit saved address
+- Local storage support
+
+### 📱 Responsive Design
+- Mobile Friendly
+- Tablet Friendly
+- Desktop Friendly
+
+---
+
+## 🛠️ Technologies Used
+
+- React.js
+- React Router DOM
+- JavaScript (ES6+)
+- CSS3
+- HTML5
+- Vite
+
+---
+
+## 📁 Project Structure
+
+```text
+src/
+│
+├── components/
+│   ├── Navbar.jsx
+│   └── Footer.jsx
+│
+├── context/
+│   └── CartContext.jsx
+│
+├── pages/
+│   ├── Home.jsx
+│   ├── Products.jsx
+│   ├── ProductDetails.jsx
+│   ├── Cart.jsx
+│   ├── Checkout.jsx
+│   ├── Payment.jsx
+│   └── Success.jsx
+│
+├── services/
+│   └── productService.js
+│
+├── data/
+│   └── Products.js
+│
+└── styles/
